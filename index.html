@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Hy-Fit | AI Fashion Agent</title>
+  <style>
+    *{box-sizing:border-box} body{margin:0;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Pretendard,Arial,sans-serif;background:linear-gradient(135deg,#faf7ff,#ffffff 45%,#f3f9ff);color:#17151f} .app{min-height:100vh;padding:28px;display:grid;grid-template-columns:1.05fr 1.35fr;gap:30px;align-items:center}.hero{padding:34px}.brand{display:flex;gap:12px;align-items:center;color:#6c2ff2;font-size:30px;font-weight:900}.logo{width:34px;height:34px;border:4px solid #6c2ff2;border-radius:12px;position:relative}.logo:before{content:'';position:absolute;width:18px;height:10px;border:3px solid #6c2ff2;border-bottom:0;border-radius:16px 16px 0 0;left:4px;top:-11px}.hero h1{font-size:45px;line-height:1.25;margin:58px 0 22px}.hero h1 span{color:#6c2ff2}.hero p{font-size:19px;color:#5d596b;line-height:1.8}.features{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin:38px 0}.feature{background:rgba(255,255,255,.86);border:1px solid #eee7ff;border-radius:16px;padding:18px;box-shadow:0 14px 35px rgba(82,47,170,.08)}.feature b{display:block;margin-bottom:6px}.feature i{font-style:normal;font-size:28px}.start{border:0;border-radius:22px;padding:19px 42px;background:linear-gradient(135deg,#8d37ff,#4d28d9);color:white;font-size:20px;font-weight:800;box-shadow:0 18px 35px rgba(93,55,210,.3);cursor:pointer}.phones{display:grid;grid-template-columns:repeat(3, minmax(250px,1fr));gap:20px}.phone{background:#fff;border:1px solid #e8e4f4;border-radius:36px;padding:20px 18px;box-shadow:0 24px 60px rgba(27,16,70,.1);min-height:650px;position:relative;overflow:hidden}.phone:before{content:'9:41';font-weight:800;font-size:13px}.icons{float:right;font-size:12px}.top{display:flex;align-items:center;justify-content:space-between;margin:26px 0 18px}.avatar{width:34px;height:34px;border-radius:50%;background:linear-gradient(#f4d2b9,#7d4b38)}h2{margin:0;font-size:22px}h3{margin:0 0 8px}.muted{color:#726f7e}.card{background:#fff;border:1px solid #eee9fa;border-radius:16px;padding:16px;margin:14px 0;box-shadow:0 8px 24px rgba(50,30,90,.06)}.purple-card{background:linear-gradient(135deg,#f4eeff,#fff);border-color:#d9c8ff}.btn{border:0;border-radius:10px;background:linear-gradient(135deg,#7538ef,#4b27d6);color:#fff;padding:12px 18px;font-weight:800;cursor:pointer}.row{display:flex;align-items:center;justify-content:space-between;gap:12px}.progress{height:8px;background:#ebe9ef;border-radius:99px;overflow:hidden;margin:12px 0}.bar{height:100%;background:linear-gradient(90deg,#6d33e9,#823cff);border-radius:99px}.deal{color:#139c50;background:#e6f8ec;border-radius:999px;padding:5px 10px;font-weight:800;font-size:13px}.quick{display:grid;grid-template-columns:repeat(4,1fr);gap:10px}.quick div{text-align:center;border-radius:14px;padding:14px 6px;font-size:12px;font-weight:700}.q1{background:#f1eaff;color:#5b2cdc}.q2{background:#fff0f0;color:#ee4c63}.q3{background:#ecfff0;color:#14a44d}.q4{background:#eaf5ff;color:#1674df}.tabs{display:flex;gap:10px;margin:20px 0}.tab{padding:10px 22px;border-radius:11px;background:#f1f0f3;font-weight:800}.active{color:#6c2ff2;background:#f4edff;border:1px solid #cbb8ff}.outfit{border:1.8px solid #ccb8ff;border-radius:18px;padding:14px;margin-top:16px}.items{display:flex;align-items:center;gap:11px;justify-content:center}.item{width:72px;height:92px;border-radius:12px;background:#f4f4f4;display:grid;place-items:center;font-size:42px}.plus{font-size:24px;font-weight:900}.metric{display:grid;grid-template-columns:1fr 1fr;gap:10px}.metric .card{margin:0}.big{font-size:30px;font-weight:900;color:#5f30e5}.list{display:grid;gap:12px}.list .card{display:flex;align-items:center;gap:14px}.thumb{width:58px;height:58px;border-radius:12px;background:#f3f1ef;display:grid;place-items:center;font-size:30px}.bottom{position:absolute;left:0;right:0;bottom:0;border-top:1px solid #eee;background:#fff;display:flex;justify-content:space-around;padding:12px 12px 16px;color:#777;font-size:12px}.bottom b{color:#6d33e9}.report-head{background:linear-gradient(135deg,#7132e8,#d956d8);color:white;border-radius:18px;padding:20px}.report-head .big{color:white}.stars{color:#8b34ff;font-size:22px;letter-spacing:2px}@media(max-width:1100px){.app{grid-template-columns:1fr}.phones{grid-template-columns:1fr}.phone{max-width:410px;margin:auto}.hero h1{font-size:34px}}
+  </style>
+</head>
+<body>
+  <main class="app">
+    <section class="hero">
+      <div class="brand"><span class="logo"></span>Hy-Fit</div>
+      <h1>나에게 딱 맞는 <span>스타일</span>,<br/>나에게 딱 맞는 소비</h1>
+      <p>AI가 당신의 일정·날씨·보유 옷·예산을 함께 분석해 코디 추천, 스마트 쇼핑, 저축 계획, 성과 리포트까지 제공하는 패션 라이프 AI Agent입니다.</p>
+      <div class="features">
+        <div class="feature"><i>👕</i><b>AI 코디 추천</b><span class="muted">일정과 날씨에 맞는 코디</span></div>
+        <div class="feature"><i>🛍️</i><b>스마트 쇼핑</b><span class="muted">할인·가격 추적</span></div>
+        <div class="feature"><i>🐷</i><b>저축 플래너</b><span class="muted">목표 구매 계획</span></div>
+        <div class="feature"><i>📊</i><b>성과 리포트</b><span class="muted">절약 효과 수치화</span></div>
+      </div>
+      <button class="start" onclick="document.querySelector('.phones').scrollIntoView({behavior:'smooth'})">시작하기 →</button>
+    </section>
+
+    <section class="phones">
+      <article class="phone">
+        <span class="icons">● ● ▬</span>
+        <div class="top"><div><b>안녕하세요, 지원님 👋</b><br><span class="muted">오늘도 멋진 하루 보내세요!</span></div><div class="avatar"></div></div>
+        <div class="card purple-card row"><div><b>오늘의 일정</b><br><br>💼 오전 출근 · 오후 미팅<br><br><button class="btn" onclick="alert('오늘의 코디 추천 화면으로 이동합니다')">오늘의 코디 보기</button></div><div style="font-size:54px">🗓️</div></div>
+        <div class="row"><h3>저축 목표</h3><span class="muted">3개 진행중</span></div>
+        <div class="card"><div class="row"><b>뉴발란스 993</b><b style="color:#6c2ff2">68%</b></div><div class="progress"><div class="bar" style="width:68%"></div></div><span class="muted">306,000원 / 450,000원 · 약 2주 남음</span></div>
+        <h3>관심 아이템 가격 알림</h3>
+        <div class="card row"><div class="row"><div class="thumb">👟</div><div><b>아디다스 삼바 OG</b><br><span class="deal">15% 할인 중 · 지금이 적정가!</span></div></div><b>›</b></div>
+        <h3>빠른 메뉴</h3><div class="quick"><div class="q1">👕<br>옷장</div><div class="q2">👜<br>등록</div><div class="q3">💰<br>저축</div><div class="q4">📊<br>리포트</div></div>
+        <nav class="bottom"><b>⌂<br>홈</b><span>▢<br>옷장</span><span>♡<br>코디</span><span>▣<br>저축</span><span>☻<br>마이</span></nav>
+      </article>
+
+      <article class="phone">
+        <span class="icons">● ● ▬</span>
+        <div class="top"><b>‹</b><h2>오늘의 코디 추천</h2><span></span></div>
+        <div class="tabs"><div class="tab active">오후 미팅</div><div class="tab">출근룩</div></div>
+        <div class="outfit"><b class="deal" style="background:#f2eaff;color:#6c2ff2">베스트 매치</b><div class="items" style="margin-top:18px"><div class="item">👚</div><span class="plus">+</span><div class="item">🤍</div><span class="plus">+</span><div class="item">👜</div></div><div class="row"><small>베이지 셔츠</small><small>화이트 스니커즈</small><small>크로스백</small></div><p>보유 아이템 <b style="color:#6c2ff2">100%</b> 활용 · 준비시간 약 <b style="color:#6c2ff2">5분</b></p></div>
+        <div class="outfit" style="border-color:#ffdca4"><div class="items"><div class="item">🧥</div><span class="plus">+</span><div class="item">👖</div><span class="plus">+</span><div class="item">👞</div></div><div class="row"><small>네이비 니트</small><small>와이드 슬랙스</small><small>로퍼</small></div><p>신발만 추가하면 코디 <b style="color:#ff7a00">2개</b> 더 가능</p></div>
+        <button class="btn" style="width:100%;margin-top:18px;font-size:17px">👕 이 코디로 준비하기</button>
+        <nav class="bottom"><span>⌂<br>홈</span><span>▢<br>옷장</span><b>♡<br>코디</b><span>▣<br>저축</span><span>☻<br>마이</span></nav>
+      </article>
+
+      <article class="phone">
+        <span class="icons">● ● ▬</span>
+        <div class="top"><b>‹</b><h2>성과 리포트</h2><span></span></div>
+        <div class="tabs"><div class="tab">주간</div><div class="tab active">월간</div><div class="tab">연간</div></div>
+        <div class="report-head"><b>이번 달 한눈에 보기 ✨</b><p>시간과 비용을 이렇게 절약했어요!</p><div class="metric"><div><span>준비 시간 절약</span><div class="big">75%</div><small>20분 → 5분</small></div><div><span>절약한 금액</span><div class="big">68,000원</div><small>이번 달 누적</small></div></div></div>
+        <div class="list">
+          <div class="card row"><span>🛍️ 충동구매 방지<br><small class="muted">지난 달 대비 60% 감소</small></span><b>4건</b></div>
+          <div class="card row"><span>👕 보유 옷 활용도<br><small class="muted">지난 달 45% → 87%</small></span><b style="color:#15a565">87%</b></div>
+          <div class="card row"><span>🎯 저축 목표 달성률<br><small class="muted">3개 목표 진행 중</small></span><b>68%</b></div>
+          <div class="card row"><span>⭐ AI 추천 만족도<br><span class="stars">★★★★★</span></span><b>4.8 / 5</b></div>
+        </div>
+        <nav class="bottom"><span>⌂<br>홈</span><span>▢<br>옷장</span><span>♡<br>코디</span><span>▣<br>저축</span><b>▥<br>리포트</b></nav>
+      </article>
+    </section>
+  </main>
+</body>
+</html>
